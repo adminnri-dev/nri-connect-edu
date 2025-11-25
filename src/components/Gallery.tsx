@@ -1,7 +1,13 @@
 import { Card } from "@/components/ui/card";
+import nriLogoGallery from "@/assets/nri-logo-gallery.png";
 
 const Gallery = () => {
   const images = [
+    {
+      src: nriLogoGallery,
+      title: "NRI High School Logo",
+      category: "Branding"
+    },
     {
       src: "/placeholder.svg",
       title: "Modern Classrooms",
